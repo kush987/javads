@@ -1,0 +1,37 @@
+{
+  "name": "@javads/algorithms",
+  "version": "0.1.0",
+  "description": "Java-style Data Structures & Algorithms - Sorting algorithms and utilities",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "keywords": [
+    "data-structures",
+    "algorithms",
+    "sorting",
+    "quicksort",
+    "mergesort",
+    "heapsort",
+    "java",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/javads-project.git",
+    "directory": "packages/algorithms"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@javads/core": "^0.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

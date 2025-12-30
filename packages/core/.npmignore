@@ -1,0 +1,28 @@
+# Source files
+src/
+
+# Development files
+*.md
+!README.md
+
+# Build artifacts (keep dist/)
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# Misc
+.DS_Store
+.env
+.env.local
+
+

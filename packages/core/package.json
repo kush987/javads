@@ -1,0 +1,36 @@
+{
+  "name": "@javads/core",
+  "version": "0.1.0",
+  "description": "Java-style Data Structures & Algorithms - Core data structures (Stack, Queue, Tree, Graph, HashMap, etc.)",
+  "author": "Kushal Kumar Rajak",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "keywords": [
+    "data-structures",
+    "algorithms",
+    "java",
+    "collections",
+    "stack",
+    "queue",
+    "tree",
+    "graph",
+    "hashmap",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/javads-project.git",
+    "directory": "packages/core"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

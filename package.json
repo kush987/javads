@@ -1,0 +1,27 @@
+{
+  "name": "javads",
+  "description": "DSA library for TypeScript",
+  "keywords": [
+    "dsa",
+    "data-structure",
+    "algorithms",
+    "javascript",
+    "typescript"
+  ],
+  "author": "Kushal Kumar Rajak",
+  "license": "ISC",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -ws",
+    "test": "npm run test -ws",
+    "publish:core": "cd packages/core && npm publish --access public",
+    "publish:algorithms": "cd packages/algorithms && npm publish --access public",
+    "publish:all": "npm run build && npm run publish:core && npm run publish:algorithms"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
